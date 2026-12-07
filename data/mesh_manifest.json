@@ -1,0 +1,57 @@
+[
+  {
+    "model_id": "chair_0884",
+    "category": "chair",
+    "split": "train",
+    "filename": "chair_0884.off",
+    "drive_id": "1ZpT1uXSkNNT0UT42ylB676PQCt8kx5EY",
+    "bytes": 18068,
+    "sha256": "dc6d5168895b5e8b91e25e8e9506554856be8c43b9e87420bb62e978404380aa",
+    "source_url": "https://drive.google.com/file/d/1ZpT1uXSkNNT0UT42ylB676PQCt8kx5EY/view",
+    "geometry": "meshes/chair_0884.json"
+  },
+  {
+    "model_id": "chair_0885",
+    "category": "chair",
+    "split": "train",
+    "filename": "chair_0885.off",
+    "drive_id": "1y2IEM3p5dY99LP0Gctcda2Y4Jx-oMJDf",
+    "bytes": 58306,
+    "sha256": "a5b7251805961d9dc8059b1598f09107f83fc3fb45b30de40e79313685559bc2",
+    "source_url": "https://drive.google.com/file/d/1y2IEM3p5dY99LP0Gctcda2Y4Jx-oMJDf/view",
+    "geometry": "meshes/chair_0885.json"
+  },
+  {
+    "model_id": "chair_0886",
+    "category": "chair",
+    "split": "train",
+    "filename": "chair_0886.off",
+    "drive_id": "1x62E5DsiFvTqEmcJozQrSqJzvrB-A7Mp",
+    "bytes": 131710,
+    "sha256": "1f8e4b972088dc7579034e8f93d30c27fcfb6957e8b1494ceca439dcb3e99856",
+    "source_url": "https://drive.google.com/file/d/1x62E5DsiFvTqEmcJozQrSqJzvrB-A7Mp/view",
+    "geometry": "meshes/chair_0886.json"
+  },
+  {
+    "model_id": "chair_0866",
+    "category": "chair",
+    "split": "train",
+    "filename": "chair_0866.off",
+    "drive_id": "1znn9XRNgbyWYDSfMMmq8_LTaM7j-D08m",
+    "bytes": 107147,
+    "sha256": "0736d01b8e2c883d384e42e9e84bbf3d4496284a63a077e145b62d06ffce7799",
+    "source_url": "https://drive.google.com/file/d/1znn9XRNgbyWYDSfMMmq8_LTaM7j-D08m/view",
+    "geometry": "meshes/chair_0866.json"
+  },
+  {
+    "model_id": "chair_0869",
+    "category": "chair",
+    "split": "train",
+    "filename": "chair_0869.off",
+    "drive_id": "1u-iLiUTV_JeLq2nqkE6Wee7o6gmcJsPK",
+    "bytes": 45410,
+    "sha256": "86f03419c765bc1d6eec5bbd65067ad3bf3b881b0badac52f57ba16c8e9b4275",
+    "source_url": "https://drive.google.com/file/d/1u-iLiUTV_JeLq2nqkE6Wee7o6gmcJsPK/view",
+    "geometry": "meshes/chair_0869.json"
+  }
+]
